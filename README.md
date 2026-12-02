@@ -44,8 +44,8 @@ the website is assembled. Do not edit these historical build files.
 
 The application was imported unchanged from `WayneHong0603/personal-resume`
 commit `d28358dfef4623e05f9a3cfc593f9d0620d46863`; its deployment instructions
-were updated for this repository. The original repository preserves its full
-development history as a backup. All future edits belong here.
+were updated for this repository. The former source repository was deleted
+after consolidation. All source changes and deployments now belong here.
 
 To roll back a website change, revert the corresponding commit on `main`;
 Actions rebuilds and republishes the reverted source. The previous branch-based

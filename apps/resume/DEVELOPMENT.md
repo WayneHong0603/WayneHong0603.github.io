@@ -54,7 +54,7 @@ Phones use a single reading column; wider screens place project text beside the 
 
 The editable source now lives in `apps/resume/` in the public
 `WayneHong0603.github.io` repository. The former private `personal-resume`
-repository is retained only as a historical backup.
+repository was deleted after consolidation; it is not needed for builds or deployment.
 
 Commit and push source changes to `main`. The GitHub Actions workflow installs
 locked dependencies, runs the existing build (including type checking and
